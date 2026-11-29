@@ -1,0 +1,9 @@
+[
+  {"product_id": "P001", "name": "Starter Plan", "category": "subscription", "unit_price": 49.00, "currency": "USD", "billing_cycle": "monthly"},
+  {"product_id": "P002", "name": "Growth Plan", "category": "subscription", "unit_price": 149.00, "currency": "USD", "billing_cycle": "monthly"},
+  {"product_id": "P003", "name": "Enterprise Plan", "category": "subscription", "unit_price": 499.00, "currency": "USD", "billing_cycle": "monthly"},
+  {"product_id": "P004", "name": "API Add-on", "category": "add-on", "unit_price": 25.00, "currency": "USD", "billing_cycle": "monthly"},
+  {"product_id": "P005", "name": "Data Export Pack", "category": "add-on", "unit_price": 15.00, "currency": "USD", "billing_cycle": "one-time"},
+  {"product_id": "P006", "name": "Priority Support", "category": "service", "unit_price": 200.00, "currency": "USD", "billing_cycle": "monthly"},
+  {"product_id": "P007", "name": "Onboarding Workshop", "category": "service", "unit_price": 1200.00, "currency": "USD", "billing_cycle": "one-time"}
+]

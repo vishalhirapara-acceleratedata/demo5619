@@ -1,0 +1,14 @@
+[
+  {"month": "2024-01", "segment": "enterprise", "country": "US", "mrr": 449.10, "new_mrr": 449.10, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-02", "segment": "mid-market", "country": "GB", "mrr": 149.00, "new_mrr": 149.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-03", "segment": "smb", "country": "DE", "mrr": 49.00, "new_mrr": 49.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-04", "segment": "enterprise", "country": "US", "mrr": 71.25, "new_mrr": 0.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-04", "segment": "mid-market", "country": "US", "mrr": 149.00, "new_mrr": 149.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-05", "segment": "smb", "country": "FR", "mrr": 49.00, "new_mrr": 49.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-06", "segment": "enterprise", "country": "US", "mrr": 1048.30, "new_mrr": 1048.30, "churned_mrr": 0.00, "transaction_count": 2},
+  {"month": "2024-07", "segment": "enterprise", "country": "US", "mrr": 1048.30, "new_mrr": 0.00, "churned_mrr": 0.00, "transaction_count": 2},
+  {"month": "2024-08", "segment": "mid-market", "country": "CA", "mrr": 149.00, "new_mrr": 149.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-08", "segment": "smb", "country": "DE", "mrr": 1200.00, "new_mrr": 0.00, "churned_mrr": 0.00, "transaction_count": 1},
+  {"month": "2024-09", "segment": "smb", "country": "AU", "mrr": 0.00, "new_mrr": 0.00, "churned_mrr": 0.00, "transaction_count": 0},
+  {"month": "2024-10", "segment": "mid-market", "country": "US", "mrr": 30.00, "new_mrr": 0.00, "churned_mrr": 0.00, "transaction_count": 1}
+]

@@ -1,0 +1,14 @@
+[
+  {"transaction_id": "TXN-5001", "order_id": "ORD-1001", "customer_id": "C001", "amount": 449.10, "currency": "USD", "payment_method": "bank_transfer", "paid_at": "2024-01-22", "status": "settled"},
+  {"transaction_id": "TXN-5002", "order_id": "ORD-1002", "customer_id": "C002", "amount": 149.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-02-10", "status": "settled"},
+  {"transaction_id": "TXN-5003", "order_id": "ORD-1003", "customer_id": "C003", "amount": 49.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-03-25", "status": "settled"},
+  {"transaction_id": "TXN-5004", "order_id": "ORD-1004", "customer_id": "C001", "amount": 71.25, "currency": "USD", "payment_method": "bank_transfer", "paid_at": "2024-04-03", "status": "settled"},
+  {"transaction_id": "TXN-5005", "order_id": "ORD-1005", "customer_id": "C004", "amount": 149.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-04-15", "status": "settled"},
+  {"transaction_id": "TXN-5006", "order_id": "ORD-1006", "customer_id": "C005", "amount": 49.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-05-10", "status": "settled"},
+  {"transaction_id": "TXN-5007", "order_id": "ORD-1007", "customer_id": "C006", "amount": 848.30, "currency": "USD", "payment_method": "bank_transfer", "paid_at": "2024-06-22", "status": "settled"},
+  {"transaction_id": "TXN-5008", "order_id": "ORD-1008", "customer_id": "C006", "amount": 200.00, "currency": "USD", "payment_method": "bank_transfer", "paid_at": "2024-06-22", "status": "settled"},
+  {"transaction_id": "TXN-5009", "order_id": "ORD-1009", "customer_id": "C007", "amount": 149.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-08-01", "status": "settled"},
+  {"transaction_id": "TXN-5010", "order_id": "ORD-1010", "customer_id": "C003", "amount": 1200.00, "currency": "USD", "payment_method": "bank_transfer", "paid_at": "2024-08-07", "status": "settled"},
+  {"transaction_id": "TXN-5011", "order_id": "ORD-1011", "customer_id": "C008", "amount": 49.00, "currency": "USD", "payment_method": "credit_card", "paid_at": null, "status": "pending"},
+  {"transaction_id": "TXN-5012", "order_id": "ORD-1012", "customer_id": "C004", "amount": 30.00, "currency": "USD", "payment_method": "credit_card", "paid_at": "2024-10-04", "status": "settled"}
+]
