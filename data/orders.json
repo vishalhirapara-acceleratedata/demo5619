@@ -1,0 +1,62 @@
+[
+  {
+    "order_id": "ORD-10001",
+    "customer_id": "CUST-001",
+    "order_date": "2026-01-05",
+    "status": "closed_won",
+    "product_line": "Platform License",
+    "quantity": 10,
+    "unit_price_usd": 5000.00,
+    "total_amount_usd": 50000.00,
+    "currency": "USD",
+    "close_date": "2026-01-20"
+  },
+  {
+    "order_id": "ORD-10002",
+    "customer_id": "CUST-002",
+    "order_date": "2026-02-14",
+    "status": "closed_won",
+    "product_line": "Professional Services",
+    "quantity": 40,
+    "unit_price_usd": 250.00,
+    "total_amount_usd": 10000.00,
+    "currency": "USD",
+    "close_date": "2026-02-28"
+  },
+  {
+    "order_id": "ORD-10003",
+    "customer_id": "CUST-003",
+    "order_date": "2026-03-01",
+    "status": "closed_won",
+    "product_line": "Platform License",
+    "quantity": 25,
+    "unit_price_usd": 5000.00,
+    "total_amount_usd": 125000.00,
+    "currency": "USD",
+    "close_date": "2026-03-15"
+  },
+  {
+    "order_id": "ORD-10004",
+    "customer_id": "CUST-004",
+    "order_date": "2026-04-08",
+    "status": "closed_lost",
+    "product_line": "Starter Pack",
+    "quantity": 2,
+    "unit_price_usd": 1200.00,
+    "total_amount_usd": 2400.00,
+    "currency": "USD",
+    "close_date": "2026-04-22"
+  },
+  {
+    "order_id": "ORD-10005",
+    "customer_id": "CUST-005",
+    "order_date": "2026-05-19",
+    "status": "in_progress",
+    "product_line": "Platform License",
+    "quantity": 8,
+    "unit_price_usd": 5000.00,
+    "total_amount_usd": 40000.00,
+    "currency": "USD",
+    "close_date": null
+  }
+]

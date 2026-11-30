@@ -1,0 +1,57 @@
+[
+  {
+    "product_id": "PROD-001",
+    "name": "Platform License",
+    "category": "Software",
+    "billing_model": "per_seat_annual",
+    "unit_price_usd": 5000.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2021-06-01",
+    "description": "Annual per-seat license for the core platform."
+  },
+  {
+    "product_id": "PROD-002",
+    "name": "Professional Services",
+    "category": "Services",
+    "billing_model": "time_and_materials",
+    "unit_price_usd": 250.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2021-06-01",
+    "description": "Billed per hour of consultant time."
+  },
+  {
+    "product_id": "PROD-003",
+    "name": "Starter Pack",
+    "category": "Software",
+    "billing_model": "flat_annual",
+    "unit_price_usd": 1200.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2022-03-15",
+    "description": "Entry-level flat-rate annual subscription for SMB customers."
+  },
+  {
+    "product_id": "PROD-004",
+    "name": "Data Connector Add-on",
+    "category": "Add-on",
+    "billing_model": "flat_annual",
+    "unit_price_usd": 2000.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-01-10",
+    "description": "Unlocks premium data connectors per workspace."
+  },
+  {
+    "product_id": "PROD-005",
+    "name": "Legacy On-Premise License",
+    "category": "Software",
+    "billing_model": "perpetual",
+    "unit_price_usd": 15000.00,
+    "currency": "USD",
+    "is_active": false,
+    "launched_at": "2019-04-01",
+    "description": "Perpetual on-premise license. Discontinued in 2024."
+  }
+]

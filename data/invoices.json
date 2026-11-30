@@ -1,0 +1,62 @@
+[
+  {
+    "invoice_id": "INV-20001",
+    "order_id": "ORD-10001",
+    "customer_id": "CUST-001",
+    "invoice_date": "2026-01-21",
+    "due_date": "2026-02-20",
+    "amount_usd": 50000.00,
+    "tax_usd": 4250.00,
+    "total_due_usd": 54250.00,
+    "status": "paid",
+    "paid_date": "2026-02-18"
+  },
+  {
+    "invoice_id": "INV-20002",
+    "order_id": "ORD-10002",
+    "customer_id": "CUST-002",
+    "invoice_date": "2026-03-01",
+    "due_date": "2026-03-31",
+    "amount_usd": 10000.00,
+    "tax_usd": 850.00,
+    "total_due_usd": 10850.00,
+    "status": "paid",
+    "paid_date": "2026-03-28"
+  },
+  {
+    "invoice_id": "INV-20003",
+    "order_id": "ORD-10003",
+    "customer_id": "CUST-003",
+    "invoice_date": "2026-03-16",
+    "due_date": "2026-04-15",
+    "amount_usd": 125000.00,
+    "tax_usd": 0.00,
+    "total_due_usd": 125000.00,
+    "status": "overdue",
+    "paid_date": null
+  },
+  {
+    "invoice_id": "INV-20004",
+    "order_id": "ORD-10001",
+    "customer_id": "CUST-001",
+    "invoice_date": "2026-07-21",
+    "due_date": "2026-08-20",
+    "amount_usd": 50000.00,
+    "tax_usd": 4250.00,
+    "total_due_usd": 54250.00,
+    "status": "sent",
+    "paid_date": null
+  },
+  {
+    "invoice_id": "INV-20005",
+    "order_id": "ORD-10002",
+    "customer_id": "CUST-002",
+    "invoice_date": "2026-09-01",
+    "due_date": "2026-09-30",
+    "amount_usd": 10000.00,
+    "tax_usd": 850.00,
+    "total_due_usd": 10850.00,
+    "status": "draft",
+    "paid_date": null
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "rep_id": "REP-001",
+    "name": "Sarah Jones",
+    "email": "sarah.jones@revdemo.com",
+    "team": "Enterprise",
+    "region": "Northeast",
+    "hire_date": "2020-04-01",
+    "quota_usd": 500000.00,
+    "is_active": true,
+    "manager_id": null
+  },
+  {
+    "rep_id": "REP-002",
+    "name": "Tom Reyes",
+    "email": "tom.reyes@revdemo.com",
+    "team": "Mid-Market",
+    "region": "West",
+    "hire_date": "2021-09-15",
+    "quota_usd": 300000.00,
+    "is_active": true,
+    "manager_id": "REP-001"
+  },
+  {
+    "rep_id": "REP-003",
+    "name": "Linda Park",
+    "email": "linda.park@revdemo.com",
+    "team": "SMB",
+    "region": "Southeast",
+    "hire_date": "2022-02-28",
+    "quota_usd": 150000.00,
+    "is_active": true,
+    "manager_id": "REP-001"
+  },
+  {
+    "rep_id": "REP-004",
+    "name": "James Wu",
+    "email": "james.wu@revdemo.com",
+    "team": "Enterprise",
+    "region": "EMEA",
+    "hire_date": "2019-11-05",
+    "quota_usd": 600000.00,
+    "is_active": true,
+    "manager_id": null
+  },
+  {
+    "rep_id": "REP-005",
+    "name": "Maria Costa",
+    "email": "maria.costa@revdemo.com",
+    "team": "Mid-Market",
+    "region": "EMEA",
+    "hire_date": "2023-06-12",
+    "quota_usd": 250000.00,
+    "is_active": false,
+    "manager_id": "REP-004"
+  }
+]
