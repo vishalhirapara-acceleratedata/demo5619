@@ -1,0 +1,62 @@
+[
+  {
+    "ticket_id": "TKT-001",
+    "customer_id": "CUST-001",
+    "subject": "Invoice #INV-2024-089 charged incorrect amount after plan upgrade",
+    "category": "billing",
+    "priority": "high",
+    "status": "resolved",
+    "created_at": "2024-09-03T10:14:22Z",
+    "resolved_at": "2024-09-05T15:30:00Z",
+    "satisfaction_score": 4,
+    "assigned_agent": "maya.chen@revdemo.com"
+  },
+  {
+    "ticket_id": "TKT-002",
+    "customer_id": "CUST-002",
+    "subject": "API webhook not firing on deal stage change events",
+    "category": "technical",
+    "priority": "critical",
+    "status": "in_progress",
+    "created_at": "2024-11-20T08:47:05Z",
+    "resolved_at": null,
+    "satisfaction_score": null,
+    "assigned_agent": "raj.patel@revdemo.com"
+  },
+  {
+    "ticket_id": "TKT-003",
+    "customer_id": "CUST-003",
+    "subject": "Need assistance setting up SSO with Azure AD for new team",
+    "category": "onboarding",
+    "priority": "medium",
+    "status": "resolved",
+    "created_at": "2024-10-11T13:22:40Z",
+    "resolved_at": "2024-10-14T09:15:00Z",
+    "satisfaction_score": 5,
+    "assigned_agent": "maya.chen@revdemo.com"
+  },
+  {
+    "ticket_id": "TKT-004",
+    "customer_id": "CUST-004",
+    "subject": "Request to add bulk CSV export for revenue reports",
+    "category": "feature_request",
+    "priority": "low",
+    "status": "open",
+    "created_at": "2024-11-28T16:05:11Z",
+    "resolved_at": null,
+    "satisfaction_score": null,
+    "assigned_agent": "linda.park@revdemo.com"
+  },
+  {
+    "ticket_id": "TKT-005",
+    "customer_id": "CUST-005",
+    "subject": "Unable to add new billing contact under account settings",
+    "category": "account",
+    "priority": "medium",
+    "status": "closed",
+    "created_at": "2024-08-19T11:33:58Z",
+    "resolved_at": "2024-08-21T14:00:00Z",
+    "satisfaction_score": 3,
+    "assigned_agent": "raj.patel@revdemo.com"
+  }
+]
