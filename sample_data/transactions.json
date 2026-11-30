@@ -1,0 +1,90 @@
+[
+  {
+    "transaction_id": "TXN-50001",
+    "order_id": "ORD-10001",
+    "customer_id": "CUST-001",
+    "transaction_date": "2024-08-01",
+    "type": "payment",
+    "amount": 30000.00,
+    "currency": "USD",
+    "payment_method": "bank_transfer",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50002",
+    "order_id": "ORD-10002",
+    "customer_id": "CUST-002",
+    "transaction_date": "2024-08-05",
+    "type": "payment",
+    "amount": 4500.00,
+    "currency": "USD",
+    "payment_method": "credit_card",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50003",
+    "order_id": "ORD-10003",
+    "customer_id": "CUST-003",
+    "transaction_date": "2024-09-10",
+    "type": "payment",
+    "amount": 27000.00,
+    "currency": "USD",
+    "payment_method": "bank_transfer",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50004",
+    "order_id": "ORD-10003",
+    "customer_id": "CUST-003",
+    "transaction_date": "2024-10-10",
+    "type": "payment",
+    "amount": 27000.00,
+    "currency": "USD",
+    "payment_method": "bank_transfer",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50005",
+    "order_id": "ORD-10004",
+    "customer_id": "CUST-004",
+    "transaction_date": "2024-09-22",
+    "type": "payment",
+    "amount": 1200.00,
+    "currency": "USD",
+    "payment_method": "credit_card",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50006",
+    "order_id": "ORD-10004",
+    "customer_id": "CUST-004",
+    "transaction_date": "2024-11-01",
+    "type": "refund",
+    "amount": -600.00,
+    "currency": "USD",
+    "payment_method": "credit_card",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50007",
+    "order_id": "ORD-10005",
+    "customer_id": "CUST-005",
+    "transaction_date": "2024-10-01",
+    "type": "payment",
+    "amount": 7560.00,
+    "currency": "USD",
+    "payment_method": "bank_transfer",
+    "status": "settled"
+  },
+  {
+    "transaction_id": "TXN-50008",
+    "order_id": "ORD-10007",
+    "customer_id": "CUST-007",
+    "transaction_date": "2024-11-03",
+    "type": "payment",
+    "amount": 45000.00,
+    "currency": "USD",
+    "payment_method": "bank_transfer",
+    "status": "pending"
+  }
+]

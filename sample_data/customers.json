@@ -1,0 +1,79 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "name": "Acme Corp",
+    "email": "billing@acmecorp.com",
+    "segment": "enterprise",
+    "country": "US",
+    "state": "CA",
+    "created_at": "2024-01-15T09:00:00Z",
+    "mrr": 12000.00,
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST-002",
+    "name": "Bright Horizons LLC",
+    "email": "accounts@brighthorizons.com",
+    "segment": "mid-market",
+    "country": "US",
+    "state": "TX",
+    "created_at": "2024-02-03T11:30:00Z",
+    "mrr": 4500.00,
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST-003",
+    "name": "Nordic Systems AB",
+    "email": "finance@nordicsystems.se",
+    "segment": "enterprise",
+    "country": "SE",
+    "state": null,
+    "created_at": "2024-03-20T08:15:00Z",
+    "mrr": 18750.00,
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST-004",
+    "name": "PeakView Analytics",
+    "email": "admin@peakview.io",
+    "segment": "smb",
+    "country": "US",
+    "state": "NY",
+    "created_at": "2024-04-11T14:00:00Z",
+    "mrr": 1200.00,
+    "is_active": false
+  },
+  {
+    "customer_id": "CUST-005",
+    "name": "Terra Logistics GmbH",
+    "email": "rechnungen@terralogistics.de",
+    "segment": "mid-market",
+    "country": "DE",
+    "state": null,
+    "created_at": "2024-05-07T10:45:00Z",
+    "mrr": 6300.00,
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST-006",
+    "name": "Sunrise Media Inc",
+    "email": "ap@sunrisemedia.com",
+    "segment": "smb",
+    "country": "US",
+    "state": "FL",
+    "created_at": "2024-06-18T13:20:00Z",
+    "mrr": 950.00,
+    "is_active": true
+  },
+  {
+    "customer_id": "CUST-007",
+    "name": "Quantum Retail Group",
+    "email": "purchasing@quantumretail.com",
+    "segment": "enterprise",
+    "country": "GB",
+    "state": null,
+    "created_at": "2024-07-02T09:00:00Z",
+    "mrr": 22500.00,
+    "is_active": true
+  }
+]

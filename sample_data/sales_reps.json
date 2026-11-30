@@ -1,0 +1,52 @@
+[
+  {
+    "rep_id": "REP-001",
+    "name": "Jordan Ellis",
+    "email": "jellis@example.com",
+    "region": "North America",
+    "team": "smb",
+    "hire_date": "2022-03-14",
+    "quota_usd": 500000.00,
+    "is_active": true
+  },
+  {
+    "rep_id": "REP-002",
+    "name": "Priya Sharma",
+    "email": "psharma@example.com",
+    "region": "EMEA",
+    "team": "enterprise",
+    "hire_date": "2021-07-01",
+    "quota_usd": 1200000.00,
+    "is_active": true
+  },
+  {
+    "rep_id": "REP-003",
+    "name": "Marcus Webb",
+    "email": "mwebb@example.com",
+    "region": "North America",
+    "team": "enterprise",
+    "hire_date": "2020-11-22",
+    "quota_usd": 1500000.00,
+    "is_active": true
+  },
+  {
+    "rep_id": "REP-004",
+    "name": "Amara Osei",
+    "email": "aosei@example.com",
+    "region": "APAC",
+    "team": "mid-market",
+    "hire_date": "2023-02-06",
+    "quota_usd": 750000.00,
+    "is_active": true
+  },
+  {
+    "rep_id": "REP-005",
+    "name": "Lena Hoffmann",
+    "email": "lhoffmann@example.com",
+    "region": "EMEA",
+    "team": "smb",
+    "hire_date": "2023-08-15",
+    "quota_usd": 400000.00,
+    "is_active": false
+  }
+]

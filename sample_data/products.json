@@ -1,0 +1,72 @@
+[
+  {
+    "product_id": "PROD-001",
+    "name": "Starter Plan",
+    "category": "subscription",
+    "billing_cycle": "monthly",
+    "unit_price": 99.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-01-01"
+  },
+  {
+    "product_id": "PROD-002",
+    "name": "Growth Plan",
+    "category": "subscription",
+    "billing_cycle": "monthly",
+    "unit_price": 299.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-01-01"
+  },
+  {
+    "product_id": "PROD-003",
+    "name": "Enterprise Plan",
+    "category": "subscription",
+    "billing_cycle": "annual",
+    "unit_price": 2500.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-03-15"
+  },
+  {
+    "product_id": "PROD-004",
+    "name": "Pro Add-on: Advanced Analytics",
+    "category": "add-on",
+    "billing_cycle": "monthly",
+    "unit_price": 150.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-06-01"
+  },
+  {
+    "product_id": "PROD-005",
+    "name": "Pro Add-on: API Access",
+    "category": "add-on",
+    "billing_cycle": "monthly",
+    "unit_price": 75.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-06-01"
+  },
+  {
+    "product_id": "PROD-006",
+    "name": "Professional Services — Onboarding",
+    "category": "one-time",
+    "billing_cycle": "one-time",
+    "unit_price": 4000.00,
+    "currency": "USD",
+    "is_active": true,
+    "launched_at": "2023-01-01"
+  },
+  {
+    "product_id": "PROD-007",
+    "name": "Legacy Basic Plan",
+    "category": "subscription",
+    "billing_cycle": "monthly",
+    "unit_price": 49.00,
+    "currency": "USD",
+    "is_active": false,
+    "launched_at": "2022-01-01"
+  }
+]

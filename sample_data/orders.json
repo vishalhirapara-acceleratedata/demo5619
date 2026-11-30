@@ -1,0 +1,107 @@
+[
+  {
+    "order_id": "ORD-10001",
+    "customer_id": "CUST-001",
+    "sales_rep_id": "REP-003",
+    "order_date": "2024-08-01",
+    "status": "closed_won",
+    "total_amount": 30000.00,
+    "currency": "USD",
+    "discount_pct": 0.0,
+    "contract_months": 12,
+    "lines": [
+      { "product_id": "PROD-003", "quantity": 1, "unit_price": 2500.00 },
+      { "product_id": "PROD-004", "quantity": 1, "unit_price": 150.00 },
+      { "product_id": "PROD-006", "quantity": 1, "unit_price": 4000.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10002",
+    "customer_id": "CUST-002",
+    "sales_rep_id": "REP-001",
+    "order_date": "2024-08-05",
+    "status": "closed_won",
+    "total_amount": 4500.00,
+    "currency": "USD",
+    "discount_pct": 0.05,
+    "contract_months": 1,
+    "lines": [
+      { "product_id": "PROD-002", "quantity": 1, "unit_price": 299.00 },
+      { "product_id": "PROD-005", "quantity": 1, "unit_price": 75.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10003",
+    "customer_id": "CUST-003",
+    "sales_rep_id": "REP-002",
+    "order_date": "2024-09-10",
+    "status": "closed_won",
+    "total_amount": 54000.00,
+    "currency": "USD",
+    "discount_pct": 0.10,
+    "contract_months": 24,
+    "lines": [
+      { "product_id": "PROD-003", "quantity": 2, "unit_price": 2500.00 },
+      { "product_id": "PROD-004", "quantity": 2, "unit_price": 150.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10004",
+    "customer_id": "CUST-004",
+    "sales_rep_id": "REP-001",
+    "order_date": "2024-09-22",
+    "status": "churned",
+    "total_amount": 1200.00,
+    "currency": "USD",
+    "discount_pct": 0.0,
+    "contract_months": 12,
+    "lines": [
+      { "product_id": "PROD-001", "quantity": 1, "unit_price": 99.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10005",
+    "customer_id": "CUST-005",
+    "sales_rep_id": "REP-003",
+    "order_date": "2024-10-01",
+    "status": "closed_won",
+    "total_amount": 7560.00,
+    "currency": "USD",
+    "discount_pct": 0.0,
+    "contract_months": 12,
+    "lines": [
+      { "product_id": "PROD-002", "quantity": 1, "unit_price": 299.00 },
+      { "product_id": "PROD-005", "quantity": 1, "unit_price": 75.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10006",
+    "customer_id": "CUST-006",
+    "sales_rep_id": "REP-002",
+    "order_date": "2024-10-14",
+    "status": "in_progress",
+    "total_amount": 950.00,
+    "currency": "USD",
+    "discount_pct": 0.0,
+    "contract_months": 1,
+    "lines": [
+      { "product_id": "PROD-001", "quantity": 1, "unit_price": 99.00 }
+    ]
+  },
+  {
+    "order_id": "ORD-10007",
+    "customer_id": "CUST-007",
+    "sales_rep_id": "REP-003",
+    "order_date": "2024-11-03",
+    "status": "closed_won",
+    "total_amount": 90000.00,
+    "currency": "USD",
+    "discount_pct": 0.15,
+    "contract_months": 36,
+    "lines": [
+      { "product_id": "PROD-003", "quantity": 3, "unit_price": 2500.00 },
+      { "product_id": "PROD-004", "quantity": 3, "unit_price": 150.00 },
+      { "product_id": "PROD-006", "quantity": 1, "unit_price": 4000.00 }
+    ]
+  }
+]
