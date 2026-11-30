@@ -1,0 +1,10 @@
+[sources.shopify_orders]
+connector = "shopify"
+shop_url = "demo.myshopify.com"
+
+[sources.stripe_payments]
+connector = "stripe"
+
+[sources.warehouse_postgres]
+connector = "postgresql"
+schema = "public"
