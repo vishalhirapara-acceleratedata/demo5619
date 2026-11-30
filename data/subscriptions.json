@@ -1,0 +1,67 @@
+[
+  {
+    "subscription_id": "SUB-001",
+    "customer_id": "CUST-001",
+    "product_id": "PROD-001",
+    "plan_name": "Platform License – Enterprise Annual",
+    "billing_cycle": "annual",
+    "mrr_usd": 4166.67,
+    "arr_usd": 50000.00,
+    "start_date": "2024-01-15",
+    "renewal_date": "2025-01-15",
+    "status": "active",
+    "auto_renew": true
+  },
+  {
+    "subscription_id": "SUB-002",
+    "customer_id": "CUST-002",
+    "product_id": "PROD-003",
+    "plan_name": "Starter Pack – Monthly",
+    "billing_cycle": "monthly",
+    "mrr_usd": 100.00,
+    "arr_usd": 1200.00,
+    "start_date": "2024-03-01",
+    "renewal_date": "2025-03-01",
+    "status": "active",
+    "auto_renew": true
+  },
+  {
+    "subscription_id": "SUB-003",
+    "customer_id": "CUST-003",
+    "product_id": "PROD-001",
+    "plan_name": "Platform License – Mid-Market Annual",
+    "billing_cycle": "annual",
+    "mrr_usd": 1666.67,
+    "arr_usd": 20000.00,
+    "start_date": "2023-07-01",
+    "renewal_date": "2024-07-01",
+    "status": "cancelled",
+    "auto_renew": false
+  },
+  {
+    "subscription_id": "SUB-004",
+    "customer_id": "CUST-004",
+    "product_id": "PROD-004",
+    "plan_name": "Data Connector Add-on – Annual",
+    "billing_cycle": "annual",
+    "mrr_usd": 166.67,
+    "arr_usd": 2000.00,
+    "start_date": "2024-06-15",
+    "renewal_date": "2025-06-15",
+    "status": "paused",
+    "auto_renew": false
+  },
+  {
+    "subscription_id": "SUB-005",
+    "customer_id": "CUST-005",
+    "product_id": "PROD-003",
+    "plan_name": "Starter Pack – Annual",
+    "billing_cycle": "annual",
+    "mrr_usd": 100.00,
+    "arr_usd": 1200.00,
+    "start_date": "2024-11-01",
+    "renewal_date": "2025-11-01",
+    "status": "pending",
+    "auto_renew": true
+  }
+]
