@@ -1,0 +1,62 @@
+[
+  {
+    "opportunity_id": "OPP-001",
+    "customer_id": "CUST-001",
+    "rep_id": "REP-003",
+    "stage": "closed_won",
+    "product_line": "Enterprise Analytics Suite",
+    "expected_amount_usd": 85000,
+    "probability_pct": 100,
+    "created_date": "2026-07-15",
+    "expected_close_date": "2026-09-30",
+    "actual_close_date": "2026-09-18"
+  },
+  {
+    "opportunity_id": "OPP-002",
+    "customer_id": "CUST-002",
+    "rep_id": "REP-001",
+    "stage": "negotiation",
+    "product_line": "Cloud Data Platform",
+    "expected_amount_usd": 142000,
+    "probability_pct": 75,
+    "created_date": "2026-09-01",
+    "expected_close_date": "2026-12-15",
+    "actual_close_date": null
+  },
+  {
+    "opportunity_id": "OPP-003",
+    "customer_id": "CUST-003",
+    "rep_id": "REP-005",
+    "stage": "proposal",
+    "product_line": "Data Governance & Compliance",
+    "expected_amount_usd": 58500,
+    "probability_pct": 50,
+    "created_date": "2026-10-10",
+    "expected_close_date": "2026-12-31",
+    "actual_close_date": null
+  },
+  {
+    "opportunity_id": "OPP-004",
+    "customer_id": "CUST-004",
+    "rep_id": "REP-002",
+    "stage": "closed_lost",
+    "product_line": "Real-Time Streaming Pipeline",
+    "expected_amount_usd": 37000,
+    "probability_pct": 0,
+    "created_date": "2026-08-05",
+    "expected_close_date": "2026-10-31",
+    "actual_close_date": "2026-10-28"
+  },
+  {
+    "opportunity_id": "OPP-005",
+    "customer_id": "CUST-005",
+    "rep_id": "REP-004",
+    "stage": "qualification",
+    "product_line": "Business Intelligence Starter",
+    "expected_amount_usd": 24000,
+    "probability_pct": 30,
+    "created_date": "2026-11-03",
+    "expected_close_date": "2027-01-31",
+    "actual_close_date": null
+  }
+]
