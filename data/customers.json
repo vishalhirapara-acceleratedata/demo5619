@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cust_001",
+    "name": "Aisha Mensah",
+    "email": "aisha.mensah@example.com",
+    "country": "Ghana",
+    "signup_date": "2024-03-12",
+    "tier": "enterprise"
+  },
+  {
+    "id": "cust_002",
+    "name": "Carlos Rivera",
+    "email": "carlos.rivera@example.com",
+    "country": "Mexico",
+    "signup_date": "2024-07-05",
+    "tier": "pro"
+  },
+  {
+    "id": "cust_003",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "country": "India",
+    "signup_date": "2025-01-19",
+    "tier": "free"
+  },
+  {
+    "id": "cust_004",
+    "name": "James Whitfield",
+    "email": "james.whitfield@example.com",
+    "country": "United States",
+    "signup_date": "2023-11-28",
+    "tier": "pro"
+  },
+  {
+    "id": "cust_005",
+    "name": "Yuki Tanaka",
+    "email": "yuki.tanaka@example.com",
+    "country": "Japan",
+    "signup_date": "2025-06-03",
+    "tier": "free"
+  }
+]

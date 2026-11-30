@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ORD-10001",
+    "customer_id": "CUST-5521",
+    "product_id": "PROD-884",
+    "quantity": 2,
+    "total_usd": 59.98,
+    "status": "delivered",
+    "order_date": "2026-11-01"
+  },
+  {
+    "id": "ORD-10002",
+    "customer_id": "CUST-3047",
+    "product_id": "PROD-213",
+    "quantity": 1,
+    "total_usd": 149.99,
+    "status": "shipped",
+    "order_date": "2026-11-15"
+  },
+  {
+    "id": "ORD-10003",
+    "customer_id": "CUST-7892",
+    "product_id": "PROD-556",
+    "quantity": 4,
+    "total_usd": 39.96,
+    "status": "delivered",
+    "order_date": "2026-11-18"
+  },
+  {
+    "id": "ORD-10004",
+    "customer_id": "CUST-1134",
+    "product_id": "PROD-102",
+    "quantity": 1,
+    "total_usd": 299.00,
+    "status": "shipped",
+    "order_date": "2026-11-25"
+  },
+  {
+    "id": "ORD-10005",
+    "customer_id": "CUST-6603",
+    "product_id": "PROD-741",
+    "quantity": 3,
+    "total_usd": 89.97,
+    "status": "pending",
+    "order_date": "2026-11-29"
+  }
+]
