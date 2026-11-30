@@ -1,0 +1,67 @@
+[
+  {
+    "contract_id": "CTR-001",
+    "customer_id": "CUST-001",
+    "order_id": "ORD-10001",
+    "contract_type": "master_service_agreement",
+    "effective_date": "2025-01-01",
+    "expiry_date": "2026-12-31",
+    "total_value_usd": 120000.00,
+    "payment_terms": "Net 30",
+    "signed_date": "2024-12-15",
+    "signed_by_customer": "Amanda Torres",
+    "status": "active"
+  },
+  {
+    "contract_id": "CTR-002",
+    "customer_id": "CUST-002",
+    "order_id": "ORD-10002",
+    "contract_type": "subscription",
+    "effective_date": "2025-03-01",
+    "expiry_date": "2026-02-28",
+    "total_value_usd": 36000.00,
+    "payment_terms": "Net 15",
+    "signed_date": "2025-02-20",
+    "signed_by_customer": "Marcus Webb",
+    "status": "active"
+  },
+  {
+    "contract_id": "CTR-003",
+    "customer_id": "CUST-003",
+    "order_id": "ORD-10003",
+    "contract_type": "statement_of_work",
+    "effective_date": "2024-06-01",
+    "expiry_date": "2024-11-30",
+    "total_value_usd": 85000.00,
+    "payment_terms": "Net 45",
+    "signed_date": "2024-05-22",
+    "signed_by_customer": "Priya Nair",
+    "status": "expired"
+  },
+  {
+    "contract_id": "CTR-004",
+    "customer_id": "CUST-004",
+    "order_id": "ORD-10004",
+    "contract_type": "nda",
+    "effective_date": "2025-07-15",
+    "expiry_date": "2027-07-14",
+    "total_value_usd": 0.00,
+    "payment_terms": "N/A",
+    "signed_date": "2025-07-10",
+    "signed_by_customer": "James Okafor",
+    "status": "active"
+  },
+  {
+    "contract_id": "CTR-005",
+    "customer_id": "CUST-005",
+    "order_id": "ORD-10005",
+    "contract_type": "subscription",
+    "effective_date": "2023-09-01",
+    "expiry_date": "2024-08-31",
+    "total_value_usd": 48000.00,
+    "payment_terms": "Net 30",
+    "signed_date": "2023-08-25",
+    "signed_by_customer": "Sofia Lindqvist",
+    "status": "terminated"
+  }
+]
