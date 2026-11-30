@@ -1,0 +1,72 @@
+[
+  {
+    "campaign_id": "CAMP-001",
+    "name": "Q4 Enterprise Email Nurture",
+    "channel": "email",
+    "target_segment": "enterprise",
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-15",
+    "budget_usd": 25000,
+    "spend_usd": 18750,
+    "leads_generated": 312,
+    "opportunities_created": 47,
+    "pipeline_influenced_usd": 2340000,
+    "status": "active"
+  },
+  {
+    "campaign_id": "CAMP-002",
+    "name": "Mid-Market Paid Search - Revenue Intelligence",
+    "channel": "paid_search",
+    "target_segment": "mid-market",
+    "start_date": "2026-09-01",
+    "end_date": "2026-11-30",
+    "budget_usd": 60000,
+    "spend_usd": 60000,
+    "leads_generated": 528,
+    "opportunities_created": 83,
+    "pipeline_influenced_usd": 1870000,
+    "status": "completed"
+  },
+  {
+    "campaign_id": "CAMP-003",
+    "name": "SaaStr Annual 2026 Sponsorship",
+    "channel": "event",
+    "target_segment": "enterprise",
+    "start_date": "2026-09-23",
+    "end_date": "2026-09-25",
+    "budget_usd": 120000,
+    "spend_usd": 118400,
+    "leads_generated": 204,
+    "opportunities_created": 31,
+    "pipeline_influenced_usd": 4150000,
+    "status": "completed"
+  },
+  {
+    "campaign_id": "CAMP-004",
+    "name": "SMB Outbound BDR Blitz - Q4",
+    "channel": "outbound",
+    "target_segment": "smb",
+    "start_date": "2026-11-01",
+    "end_date": "2026-12-31",
+    "budget_usd": 15000,
+    "spend_usd": 7200,
+    "leads_generated": 189,
+    "opportunities_created": 22,
+    "pipeline_influenced_usd": 440000,
+    "status": "active"
+  },
+  {
+    "campaign_id": "CAMP-005",
+    "name": "Revenue Operations Webinar Series",
+    "channel": "webinar",
+    "target_segment": "mid-market",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "budget_usd": 8000,
+    "spend_usd": 0,
+    "leads_generated": 0,
+    "opportunities_created": 0,
+    "pipeline_influenced_usd": 0,
+    "status": "planned"
+  }
+]
