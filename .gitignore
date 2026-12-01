@@ -1,0 +1,20 @@
+# managed: runtime
+.agents_tmp/
+/.openhands/memory/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+# managed: dlt
+**/secrets.toml
+*.duckdb
+*.duckdb.wal
+**/.dlt/.flight-secret-names.json
+**/.dlt/.safety.json
+**/last-run-preview.md
+**/.dlt/.runs/

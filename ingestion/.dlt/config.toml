@@ -8,3 +8,8 @@ connector = "stripe"
 [sources.warehouse_postgres]
 connector = "postgresql"
 schema = "public"
+
+[sources.sales_data_local]
+connector = "filesystem"
+bucket_url = "file:///workspace/sample_data/csv"
+file_glob = "*.csv"
