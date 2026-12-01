@@ -1,0 +1,6 @@
+sku,product_name,quantity,unit_cost,warehouse
+SKU-101,Widget A,500,12.50,WH-EAST
+SKU-102,Widget B,320,25.00,WH-WEST
+SKU-103,Gadget X,150,89.99,WH-EAST
+SKU-104,Gadget Y,75,129.99,WH-CENTRAL
+SKU-105,Service Pack,1000,5.00,WH-WEST

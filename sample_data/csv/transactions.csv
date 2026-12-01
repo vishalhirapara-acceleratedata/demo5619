@@ -1,0 +1,6 @@
+txn_id,date,customer_id,amount,currency,type
+TXN-001,2026-10-01,C001,250.00,USD,purchase
+TXN-002,2026-10-03,C002,89.99,USD,purchase
+TXN-003,2026-10-05,C001,250.00,USD,refund
+TXN-004,2026-10-07,C003,430.50,USD,purchase
+TXN-005,2026-10-10,C004,199.00,USD,purchase

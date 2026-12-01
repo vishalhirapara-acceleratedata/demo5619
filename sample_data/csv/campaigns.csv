@@ -1,0 +1,6 @@
+campaign_id,name,channel,budget,spend,start_date,end_date
+CAM-001,Summer Sale,email,5000.00,4200.00,2026-06-01,2026-06-30
+CAM-002,Q3 Promo,social,8000.00,7650.00,2026-07-01,2026-09-30
+CAM-003,Black Friday,paid_search,15000.00,14980.00,2026-11-25,2026-11-30
+CAM-004,Newsletter Oct,email,2000.00,1800.00,2026-10-01,2026-10-31
+CAM-005,Winter Push,social,6000.00,3100.00,2026-12-01,2026-12-31

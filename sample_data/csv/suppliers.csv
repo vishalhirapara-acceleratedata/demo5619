@@ -1,0 +1,6 @@
+supplier_id,name,country,lead_time_days,active
+S001,Acme Corp,US,7,true
+S002,Global Parts Ltd,DE,14,true
+S003,Pacific Supply,JP,21,true
+S004,Euro Goods,FR,10,false
+S005,Local Source,US,3,true
