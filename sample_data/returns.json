@@ -1,0 +1,4 @@
+[
+  {"return_id": "RET-001", "order_id": 101, "reason": "wrong_size", "refund_amount": 250.00},
+  {"return_id": "RET-002", "order_id": 103, "reason": "defective", "refund_amount": 430.50}
+]

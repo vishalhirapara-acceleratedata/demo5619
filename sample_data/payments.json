@@ -1,0 +1,5 @@
+[
+  {"payment_id": "PAY-001", "order_id": 101, "method": "credit_card", "amount": 250.00, "status": "cleared"},
+  {"payment_id": "PAY-002", "order_id": 102, "method": "paypal", "amount": 89.99, "status": "pending"},
+  {"payment_id": "PAY-003", "order_id": 103, "method": "bank_transfer", "amount": 430.50, "status": "cleared"}
+]

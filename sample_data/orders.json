@@ -1,0 +1,5 @@
+[
+  {"order_id": 101, "customer_id": 1, "amount": 250.00, "status": "shipped"},
+  {"order_id": 102, "customer_id": 2, "amount": 89.99, "status": "pending"},
+  {"order_id": 103, "customer_id": 3, "amount": 430.50, "status": "delivered"}
+]
